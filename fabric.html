@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fabric Distribution - Royals by Mercyken</title>
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="fabric.css" />
+  <!-- Luxury Serif Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="Logo" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="fabric.html" class="active">Fabric Distribution</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="cart-icon" onclick="toggleFabricCart()">
+      <span class="cart-count">0</span>
+      🛒
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH VIDEO -->
+  <section class="fabric-hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="fabric-flow.mp4" type="video/mp4">
+      <!-- Fallback image if video doesn't load -->
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">
+        <span class="word">Luxurious</span>
+        <span class="word">Fabrics</span>
+        <span class="word">Delivered</span>
+        <span class="word">Worldwide</span>
+      </h1>
+      <p class="hero-subtitle">Premium textiles for the modern couturier</p>
+      <button class="cta-button" onclick="scrollToFabrics()">
+        <span>Explore Collection</span>
+        <div class="ripple"></div>
+      </button>
+    </div>
+  </section>
+
+  <!-- FABRIC CATEGORIES GRID -->
+  <section class="fabric-categories" id="fabricCategories">
+    <h2 class="section-title reveal-text">Our Premium Collection</h2>
+    
+    <div class="categories-grid">
+      <!-- Silk Category -->
+      <div class="category-card" data-category="silk">
+        <div class="category-image">
+          <img src="silkfabric.jpg" alt="Silk Fabrics">
+          <div class="category-overlay">
+            <h3>Silk</h3>
+            <p>Luxurious & Smooth</p>
+            <button class="view-btn" onclick="openCategory('silk')">View Collection</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lace Category -->
+      <div class="category-card" data-category="lace">
+        <div class="category-image">
+          <img src="lacefabric.jpg" alt="Lace Fabrics">
+          <div class="category-overlay">
+            <h3>Lace</h3>
+            <p>Delicate & Intricate</p>
+            <button class="view-btn" onclick="openCategory('lace')">View Collection</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cotton Category -->
+      <div class="category-card" data-category="cotton">
+        <div class="category-image">
+          <img src="cottonfabric.jpg" alt="Cotton Fabrics">
+          <div class="category-overlay">
+            <h3>Cotton</h3>
+            <p>Breathable & Versatile</p>
+            <button class="view-btn" onclick="openCategory('cotton')">View Collection</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Velvet Category -->
+      <div class="category-card" data-category="velvet">
+        <div class="category-image">
+          <img src="velvetfabric.jpg" alt="Velvet Fabrics">
+          <div class="category-overlay">
+            <h3>Velvet</h3>
+            <p>Rich & Opulent</p>
+            <button class="view-btn" onclick="openCategory('velvet')">View Collection</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ankara Category -->
+      <div class="category-card" data-category="ankara">
+        <div class="category-image">
+          <img src="ankarafabric.jpg" alt="Ankara Fabrics">
+          <div class="category-overlay">
+            <h3>Ankara</h3>
+            <p>Bold & Vibrant</p>
+            <button class="view-btn" onclick="openCategory('ankara')">View Collection</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aso-Oke Category -->
+      <div class="category-card" data-category="aso-oke">
+        <div class="category-image">
+          <img src="asookefabric.jpg" alt="Aso-Oke Fabrics">
+          <div class="category-overlay">
+            <h3>Aso-Oke</h3>
+            <p>Traditional & Regal</p>
+            <button class="view-btn" onclick="openCategory('aso-oke')">View Collection</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chiffon Category -->
+      <div class="category-card" data-category="chiffon">
+        <div class="category-image">
+          <img src="chiffonfabric.jpg" alt="Chiffon Fabrics">
+          <div class="category-overlay">
+            <h3>Chiffon</h3>
+            <p>Light & Elegant</p>
+            <button class="view-btn" onclick="openCategory('chiffon')">View Collection</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brocade Category -->
+      <div class="category-card" data-category="brocade">
+        <div class="category-image">
+          <img src="brocadefabric.jpg" alt="Brocade Fabrics">
+          <div class="category-overlay">
+            <h3>Brocade</h3>
+            <p>Ornate & Luxurious</p>
+            <button class="view-btn" onclick="openCategory('brocade')">View Collection</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE FABRIC VIEWER -->
+  <section class="fabric-viewer reveal-section">
+    <h2 class="section-title reveal-text">Experience The Texture</h2>
+    <div class="viewer-container">
+      <div class="viewer-main">
+        <div class="fabric-tilt" id="fabricTilt">
+          <img src="feeltexture1.png" alt="Fabric Texture" class="fabric-texture">
+          <div class="lighting-overlay"></div>
+        </div>
+      </div>
+      <div class="viewer-comparison">
+        <h3>Swatch to Style</h3>
+        <div class="comparison-slider">
+          <div class="comparison-container">
+            <img src="feeltexture2.png" alt="Fabric Swatch" class="comparison-before">
+            <img src="feeltexture3.png" alt="Fabric on Model" class="comparison-after">
+            <input type="range" min="0" max="100" value="50" class="slider" id="comparisonSlider">
+            <div class="slider-button"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORLDWIDE SHIPPING MAP -->
+  <section class="shipping-section reveal-section">
+  <h2 class="section-title reveal-text">We Ship Worldwide</h2>
+  <div class="map-container">
+    <img src="world-map.png" alt="World Map" class="world-map">
+    
+    <!-- Then place pins on top -->
+    <div class="shipping-pin" style="top: 40%; left: 30%;" data-city="New York"></div>
+    <div class="shipping-pin" style="top: 35%; left: 55%;" data-city="London"></div>
+    <div class="shipping-pin" style="top: 50%; left: 58%;" data-city="Lagos"></div>
+    <div class="shipping-pin" style="top: 42%; left: 70%;" data-city="Dubai"></div>
+    <div class="shipping-pin" style="top: 44%; left: 80%;" data-city="Hong Kong"></div>
+    <div class="shipping-pin" style="top: 75%; left: 86%;" data-city="Sydney"></div>
+  </div>
+  </section>
+      <div class="shipping-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="50">0</span>
+          <span class="stat-label">Countries</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="10000">0</span>
+          <span class="stat-label">Orders Delivered</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="7">0</span>
+          <span class="stat-label">Days Average Delivery</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FABRIC PRODUCTS SECTION -->
+  <section class="fabric-products" id="fabricProducts">
+    <h2 class="section-title reveal-text">Featured Fabrics</h2>
+    <div class="products-horizontal-scroll">
+      <div class="products-track" id="productsTrack">
+        <!-- Products will be dynamically loaded here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOATING ORDER BUTTON -->
+  <button class="floating-order-btn" id="floatingOrderBtn" onclick="toggleOrderModal()">
+    <span class="btn-text">Order Fabrics</span>
+    <span class="btn-icon">✉</span>
+  </button>
+
+  <!-- ORDER MODAL -->
+  <div class="order-modal" id="orderModal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="toggleOrderModal()">✕</button>
+      <h2>Custom Fabric Order</h2>
+      <form class="order-form" id="orderForm">
+        <div class="form-group">
+          <input type="text" required class="form-input" id="customerName">
+          <label class="form-label">Full Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" required class="form-input" id="customerEmail">
+          <label class="form-label">Email Address</label>
+        </div>
+        <div class="form-group">
+          <input type="tel" required class="form-input" id="customerPhone">
+          <label class="form-label">Phone Number</label>
+        </div>
+        <div class="form-group">
+          <select required class="form-input" id="fabricType">
+            <option value="">Select Fabric Type</option>
+            <option value="silk">Silk</option>
+            <option value="lace">Lace</option>
+            <option value="cotton">Cotton</option>
+            <option value="velvet">Velvet</option>
+            <option value="ankara">Ankara</option>
+            <option value="aso-oke">Aso-Oke</option>
+            <option value="chiffon">Chiffon</option>
+            <option value="brocade">Brocade</option>
+          </select>
+          <label class="form-label select-label">Fabric Type</label>
+        </div>
+        <div class="form-group">
+          <input type="number" required class="form-input" id="yardage" min="1" step="0.5">
+          <label class="form-label">Yardage Required</label>
+        </div>
+        <div class="form-group">
+          <textarea required class="form-input" id="specialRequests" rows="3"></textarea>
+          <label class="form-label">Special Requests</label>
+        </div>
+        <button type="submit" class="submit-btn">
+          <span>Submit Order</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FABRIC CART SIDEBAR -->
+  <div class="fabric-cart-sidebar" id="fabricCartSidebar">
+    <div class="cart-header">
+      <h2>Your Fabric Order</h2>
+      <button class="close-cart" onclick="toggleFabricCart()">✕</button>
+    </div>
+    <div class="cart-items" id="fabricCartItems">
+      <!-- Cart items will be added here dynamically -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="fabricCartTotal">₦0</span>
+      </div>
+      <button class="checkout-btn" onclick="checkoutFabrics()">Place Order</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Royals by Mercyken - Fabrics Delivered Worldwide</p>
+  </footer>
+
+  <script src="fabric.js"></script>
+</body>
+</html>

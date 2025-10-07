@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery - Royals by Mercyken</title>
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="gallery.css" />
+  <!-- Luxury Serif Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="Logo" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="fabric.html">Fabric Distribution</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="cart-icon" onclick="toggleCart()">
+      <span class="cart-count">0</span>
+      🛒
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="gallery-hero">
+    <img src="gallerybanner.png" alt="Fabric Banner" class="banner-image" />
+    <h1 class="gallery-title">ROYALS BY MERCYKEN GALLERY</h1>
+  </section>
+
+  <!-- GALLERY GRID -->
+  <section class="gallery-section">
+    <div class="gallery-grid">
+      <!-- Item 1 -->
+      <div class="gallery-item" data-id="1" data-name="Bold Red Dinner Gown" data-price="45000">
+        <div class="item-image">
+          <img src="1.png" alt="Bold Red Dinner Gown">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Bold Red Dinner Gown</h3>
+        <p class="item-price">₦45,000</p>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="gallery-item" data-id="2" data-name="African Print Blazer Set" data-price="38000">
+        <div class="item-image">
+          <img src="2.png" alt="African Print Blazer Set">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">African Print Blazer Set</h3>
+        <p class="item-price">₦38,000</p>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="gallery-item" data-id="3" data-name="Checkered Palazzo Pants" data-price="32000">
+        <div class="item-image">
+          <img src="3.png" alt="Checkered Palazzo Pants">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Checkered Palazzo Pants</h3>
+        <p class="item-price">₦32,000</p>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="gallery-item" data-id="4" data-name="Royal Brown Two Piece" data-price="42000">
+        <div class="item-image">
+          <img src="8.png" alt="Royal Brown Two Piece">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Royal Brown Two Piece</h3>
+        <p class="item-price">₦42,000</p>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="gallery-item" data-id="5" data-name="Midi Boho Outfit" data-price="35000">
+        <div class="item-image">
+          <img src="17.png" alt="Midi Boho Outfit">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Midi Boho Outfit</h3>
+        <p class="item-price">₦35,000</p>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="gallery-item" data-id="6" data-name="Peplum Blazer" data-price="55000">
+        <div class="item-image">
+          <img src="15.png" alt="Peplum Blazer">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Peplum Blazer</h3>
+        <p class="item-price">₦55,000</p>
+      </div>
+
+      <!-- Item 7 -->
+      <div class="gallery-item" data-id="7" data-name="Contemporary Jumpsuit" data-price="40000">
+        <div class="item-image">
+          <img src="pic1.png" alt="Contemporary Jumpsuit">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Contemporary Jumpsuit</h3>
+        <p class="item-price">₦40,000</p>
+      </div>
+
+      <!-- Item 8 -->
+      <div class="gallery-item" data-id="8" data-name="Elegant Evening Wrap" data-price="48000">
+        <div class="item-image">
+          <img src="11.png" alt="Elegant Evening Wrap">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Elegant Evening Wrap</h3>
+        <p class="item-price">₦48,000</p>
+      </div>
+
+      <!-- Item 9 -->
+      <div class="gallery-item" data-id="9" data-name="Fusion Maxi Skirt" data-price="33000">
+        <div class="item-image">
+          <img src="9.png" alt="Fusion Maxi Dress">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Fusion Maxi Skirt</h3>
+        <p class="item-price">₦33,000</p>
+      </div>
+
+      <!-- Item 10 -->
+      <div class="gallery-item" data-id="10" data-name="Contemporary Pantsuit" data-price="37000">
+        <div class="item-image">
+          <img src="pic7.png" alt="Contemporary Pantsuit">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Contemporary Pantsuit</h3>
+        <p class="item-price">₦37,000</p>
+      </div>
+
+      <!-- Item 11 -->
+      <div class="gallery-item" data-id="11" data-name="Ankara Sheath Dress" data-price="28000">
+        <div class="item-image">
+          <img src="pic4.png" alt="Ankara Sheath Dress">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Ankara Sheath Dress</h3>
+        <p class="item-price">₦28,000</p>
+      </div>
+
+      <!-- Item 12 -->
+      <div class="gallery-item" data-id="12" data-name="Luxury Aso-Oke Set" data-price="65000">
+        <div class="item-image">
+          <img src="12.png" alt="Luxury Aso-Oke Set">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Luxury Aso-Oke Set</h3>
+        <p class="item-price">₦65,000</p>
+      </div>
+
+      <!-- Item 13 -->
+      <div class="gallery-item" data-id="13" data-name="Fitted Aso-Ebi Gown" data-price="44000">
+        <div class="item-image">
+          <img src="14.png" alt="Fitted Aso-Ebi Gown">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Fitted Aso-Ebi Gown</h3>
+        <p class="item-price">₦44,000</p>
+      </div>
+
+      <!-- Item 14 -->
+      <div class="gallery-item" data-id="14" data-name="Off-Shoulder Mermaid Gown" data-price="36000">
+        <div class="item-image">
+          <img src="10.png" alt="Off-Shoulder Mermaid Gown">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Off-Shoulder Mermaid Gown</h3>
+        <p class="item-price">₦36,000</p>
+      </div>
+
+      <!-- Item 15 -->
+      <div class="gallery-item" data-id="15" data-name="Royal Evening Gown" data-price="58000">
+        <div class="item-image">
+          <img src="13.png" alt="Royal Evening Gown">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Royal Eveningl Gown</h3>
+        <p class="item-price">₦58,000</p>
+      </div>
+
+      <!-- Item 16 -->
+      <div class="gallery-item" data-id="16" data-name="Embellished Sheath Gown" data-price="31000">
+        <div class="item-image">
+          <img src="pic2.png" alt="Embellished Sheath Gown">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Embellished Sheath Gown</h3>
+        <p class="item-price">₦31,000</p>
+      </div>
+
+      <!-- Item 17 -->
+      <div class="gallery-item" data-id="17" data-name="Two Toned Draped Dress" data-price="46000">
+        <div class="item-image">
+          <img src="pic3.png" alt="Two Toned Draped Dress">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Two Toned Draped Gown </h3>
+        <p class="item-price">₦46,000</p>
+      </div>
+
+      <!-- Item 18 -->
+      <div class="gallery-item" data-id="18" data-name="West African Two-Piece" data-price="29000">
+        <div class="item-image">
+          <img src="pic5.png" alt="West African Two-Piece">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">West African Two-Piece</h3>
+        <p class="item-price">₦29,000</p>
+      </div>
+
+      <!-- Item 19 -->
+      <div class="gallery-item" data-id="19" data-name="Draped Bodice Gown" data-price="52000">
+        <div class="item-image">
+          <img src="pic6.png" alt="Draped Bodice Gown">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Draped Bodice Gown</h3>
+        <p class="item-price">₦52,000</p>
+      </div>
+
+      <!-- Item 20 -->
+      <div class="gallery-item" data-id="20" data-name="Net-Finish Contemporary Owambe Dress" data-price="47000">
+        <div class="item-image">
+          <img src="pic8.png" alt="Net-Finish Contemporary Owambe Dress">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Net-Finish Contemporary Owambe Dress</h3>
+        <p class="item-price">₦47,000</p>
+      </div>
+
+      <!-- Item 21 -->
+      <div class="gallery-item" data-id="21" data-name="Color-Block Pants and Blazer" data-price="39000">
+        <div class="item-image">
+          <img src="pic10.png" alt="Color-Block Pants and Blazer">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Color-Block Pants and Blazer</h3>
+        <p class="item-price">₦39,000</p>
+      </div>
+
+      <!-- Item 22 -->
+      <div class="gallery-item" data-id="22" data-name="Elegant Sequined Dress" data-price="50000">
+        <div class="item-image">
+          <img src="pic11.png" alt="Elegant Sequined Dress">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Elegant Sequined Dress</h3>
+        <p class="item-price">₦50,000</p>
+      </div>
+
+      <!-- Item 23 -->
+      <div class="gallery-item" data-id="23" data-name="Urban Senator Wear" data-price="41000">
+        <div class="item-image">
+          <img src="pic12.png" alt="Urban Senator Wear">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Urban Senator Wear</h3>
+        <p class="item-price">₦41,000</p>
+      </div>
+
+      <!-- Item 24 -->
+      <div class="gallery-item" data-id="24" data-name="Timeless A-Line Gown" data-price="43000">
+        <div class="item-image">
+          <img src="pic9.png" alt="Timeless A-Line Gown">
+          <div class="item-overlay">
+            <div class="sizes">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <h3 class="item-title">Timeless A-Line Gown</h3>
+        <p class="item-price">₦43,000</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOPPING CART SIDEBAR -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h2>Shopping Cart</h2>
+      <button class="close-cart" onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <!-- Cart items will be added here dynamically -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cartTotal">₦0</span>
+      </div>
+      <button class="checkout-btn" onclick="checkout()">Checkout</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Royals by Mercyken</p>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
